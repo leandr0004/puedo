@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"
+    name="viewport" content="width=device-width, initial-scale=1.0">>
+    <title>Reserva Exitosa</title>
+    <style>
+        body {
+            margin: 0;
+            background: #000 url('img/fondo6.jpg') no-repeat center center/cover; /* Imagen de fondo */
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-family: sans-serif;
+            text-align: center;
+        }
+        .highlight { font-weight: bold; text-decoration: underline; color: #fff; }
+        .btn { 
+            margin-top: 30px; padding: 12px 40px; background: #d9d9d9; 
+            color: #000; text-decoration: none; border-radius: 50px; font-weight: bold; 
+        }
+    </style>
+</head>
+<body>
+
+    <h1>¡Tu reserva fue exitosa!</h1>
+    
+    <div style="max-width: 500px; line-height: 1.6;">
+        <p>Gracias <span id="nombreAca" class="highlight">Invitado</span> por reservar tu ticket!!. Ya sos parte de la experiencia.</p>
+        <p>Te enviamos tu entrada con código QR a tu mail.</p>
+    </div>
+
+    <a href="index.html" class="btn">Volver</a>
+
+    <script>
+        // ESTO LEE EL NOMBRE DEL LINK
+        var params = new URLSearchParams(window.location.search);
+        var nombreRecibido = params.get('nombre');
+
+        if (nombreRecibido) {
+            // Lo pone en el HTML
+            document.getElementById('nombreAca').innerText = nombreRecibido;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Hypnotika</title>
+  <link href="https://fonts.googleapis.com/css2?family=Iceland&family=Arimo:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* --- ESTILO DEL BOTÓN (VIOLETA A BLANCO) --- */
+    .btn {
+      text-decoration: none;
+      display: inline-block;
+      padding: 15px 40px;
+      
+      /* 1. Fondo Violeta inicial */
+      background-color: #8A2BE2; 
+      color: white; /* Texto blanco para que resalte */
+      
+      border-radius: 50px;
+      font-weight: 600;
+      font-family: 'Arimo', sans-serif;
+      border: 2px solid #8A2BE2;
+      
+      /* Suavizado de la transición */
+      transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+      cursor: pointer;
+    }
+
+    /* 2. Estado al pasar el cursor (Blanco) */
+    .btn:hover {
+      background-color: white; /* El fondo pasa a blanco */
+      color: #8A2BE2;          /* El texto pasa a violeta */
+      border-color: white;    /* El borde también se vuelve blanco */
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="container">
+      <p class="subtitle">Vení a sentir una noche</p>
+      <img src="img/logo.2.png" alt="Hypnotika" class="logo">
+      <p class="description">
+        Hipnotika no es una fiesta, es una experiencia inmersiva donde sonido y energía te sacan de la rutina.
+      </p>
+      <a href="#registro" class="btn">Reserva tu ticket</a>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="container about-center">
+      <h1 class="event-title">Hypnotika Fest</h1>
+      
+      <div class="countdown">
+        <div class="flip-card"><span id="days">00</span><p>Días</p></div>
+        <div class="flip-card"><span id="hours">00</span><p>Horas</p></div>
+        <div class="flip-card"><span id="minutes">00</span><p>Minutos</p></div>
+        <div class="flip-card"><span id="seconds">00</span><p>Segundos</p></div>
+      </div>
+
+      <h2 class="about-title">¡Sobre nosotros!</h2>
+      
+      <div class="about-img-container">
+        <img src="img/imagen2.jpg" class="about-img" alt="Hypnotika">
+        <div class="image-overlay">
+          <p class="overlay-text">
+Hipnótika es una experiencia de musica electronica, que busca generar una conexion entre el publico y el sonido.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="artists-section">
+    <div class="container">
+      <div class="artists-header">
+        <h2 class="main-title">Los artistas son</h2>
+        <p class="sparkle-text">¡Espera con ilusión la música electrónica en todos sus aspectos!</p>
+      </div>
+    </div>
+    <div class="carousel-container">
+      <div class="carousel-track">
+        <div class="artist-card"><img src="img/novah.jpg" alt="Novah"><span>NOVAH</span></div>
+        <div class="artist-card"><img src="img/sara.jpg" alt="Sara Landry"><span>SARA LANDRY</span></div>
+        <div class="artist-card"><img src="img/miss.jpg" alt="Miss Monique"><span>MISS MONIQUE</span></div>
+        <div class="artist-card"><img src="img/argy.jpg" alt="Argy"><span>ARGY</span></div>
+        <div class="artist-card"><img src="img/nico.jpg" alt="Nico Moreno"><span>NICO MORENO</span></div>
+        <div class="artist-card"><img src="img/novah.jpg" alt="Novah"><span>NOVAH</span></div>
+        <div class="artist-card"><img src="img/sara.jpg" alt="Sara Landry"><span>SARA LANDRY</span></div>
+      </div>
+    </div>
+  </section>
+
+<section class="info-section">
+  <div class="container info-layout">
+    
+    <section class="info-section">
+  <div class="container info-center">
+    <h1 class="info-title">Información</h1>
+    <p class="info-subtitle">Todo lo que necesitas saber para disfrutar del evento</p>
+    
+    <div class="info-layout">
+      <div class="info-panels">
+        
+        <div class="info-card">
+          <div class="card-icon"><img src="img/ticket.png" alt=""></div>
+          <div class="card-text">
+            <h3>Acceso y entradas</h3>
+            <p>fecha: 27/05/2026<br>
+               Apertura: 00:00hs<br>
+               Ingreso hasta: 03:00hs<br>
+               Entrada con ticket digital<br>
+               Evento +18 (DNI obligatorio)</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="card-icon"><img src="img/ubicacion.png" alt=""></div>
+          <div class="card-text">
+            <h3>Ubicación</h3>
+            <img src="img/hipo.png" alt="Hipódromo" class="inner-thumb">
+            <p>hipodromo de la plata</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="card-icon"><img src="img/transporte.png" alt=""></div>
+          <div class="card-text">
+            <h3>Transporte</h3>
+            <p>Habrá micros exclusivos desde distintos puntos de la ciudad hacia la locación. Más info en Instagram: @hypnotika.fest</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-map-side">
+        <img src="img/mapa8.png " alt="Mapa" class="main-map">
+      </div>
+    </div>
+  </div>
+</section>
+
+  </div>
+</section>
+
+  <section class="sponsors-section">
+    <div class="container">
+      <h2 class="sponsors-title">¡Colaboradores del Proyecto!</h2>
+      <div class="sponsors-grid">
+        <div class="sponsor-bubble"><img src="img/bull.png" alt="Budweiser"></div>
+        <div class="sponsor-bubble"><img src="img/redbull.png" alt="Red Bull"></div>
+        <div class="sponsor-bubble"><img src="img/budweiser.png" alt="B"></div>
+        <div class="sponsor-bubble"><img src="img/rayban.png" alt="Ray-Ban"></div>
+        <div class="sponsor-bubble"><img src="img/spoty.png" alt="Spotify"></div>
+        <div class="sponsor-bubble"><img src="img/cocacola.png" alt="Coca Cola"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="registration-section" id="registro">
+    <div class="registration-layout">
+      
+      <div class="form-side">
+        <h2 class="registration-title">Anímate a disfrutar</h2>
+        <form class="registration-form">
+          <div class="input-group">
+            <label>Nombre completo</label>
+            <input type="text" id="campoNombre" placeholder="Escribe tu nombre aqui..." required>
+          </div>
+
+          <div class="input-group">
+            <label>Gmail</label>
+            <input type="email" id="campoEmail" placeholder="Escribe tu nombre aqui..." required>
+          </div>
+
+          <div class="input-group">
+            <label>Edad</label>
+            <input type="number" id="campoEdad" placeholder="Escribe tu nombre aqui..." required>
+          </div>
+
+          <button type="button" class="btn-submit" onclick="enviarAFinal()">Reservar ticket</button>
+        </form>
+      </div>
+
+      <div class="image-side">
+        <img src="img/final.jpeg" alt="DJ Hypnotika" class="reg-img">
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="main-footer">
+      <div class="footer-container">
+          <img src="img/logo.2.png" alt="Hypnotika" class="logo">
+          <div class="social-links">
+              <a href="#"><img src="img/insTa.png" alt="Instagram"></a>
+              <a href="#"><img src="img/TikTok.png" alt="TikTok"></a>
+              <a href="#"><img src="img/x.png" alt="X"></a>
+              <a href="#"><img src="img/youTube.png" alt="YouTube"></a>
+              <a href="#"><img src="img/facebook.png" alt="Facebook"></a>
+          </div>
+          <div class="footer-brand">
+              <a href="#"><img src="img/Indie.png" alt="Indie" style="width: 80px; margin-top: 20px;"></a>
+          </div>
+      </div>
+      <div class="footer-bottom">
+            <p>&copy; 2026 Hypnotika Fest. Todos los derechos reservados.IndieHoy</p>
+        </div>
+  </footer>
+
+  
+
+  <div id="infoModal" class="modal-overlay">
+    <div class="modal-content">
+      <span class="close-btn" onclick="cerrarModal()">&times;</span>
+      <h3 id="modalTitle"></h3>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    function enviarAFinal() {
+        var nombre = document.getElementById('campoNombre').value;
+        var email = document.getElementById('campoEmail').value;
+        var edad = document.getElementById('campoEdad').value;
+
+        if (nombre.trim() !== "" && email !== "" && edad !== "") {
+            if (edad < 18) {
+                alert("Debes ser mayor de 18 años para reservar.");
+                return;
+            }
+            window.location.href = "exito.html?nombre=" + encodeURIComponent(nombre);
+        } else {
+            alert("Por favor, completa todos los campos.");
+        }
+    }
+  </script>
+</body>
+</html>
